@@ -1,6 +1,6 @@
 # 📧 AI-Powered Email Responder
 
-An intelligent email automation system built with **n8n** that reads incoming Gmail messages, classifies them using AI, and auto-generates context-aware draft replies — all without human intervention.
+An intelligent email automation system built with **n8n** that reads incoming Gmail messages, classifies them using AI, and auto-generates context-aware draft replies for human review.
 
 Built as part of my AI Automation Internship at **OptimusAutomate**.
 
@@ -134,4 +134,4 @@ The following are skipped before any AI call:
 
 **Muhammad Fahad**  
 AI Automation Intern @ OptimusAutomate  
-[LinkedIn](https://linkedin.com/in/your-profile) | [GitHub](https://github.com/your-username)
+[LinkedIn](https://www.linkedin.com/in/muhammad-f56) | [GitHub](https://github.com/Fahad13-jpg)
